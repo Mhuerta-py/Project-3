@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Learning Log{% endblock title %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3">
+  <div class="container-fluid py-5">
+    <h1 class="display-5 fw-bold">Learning Log</h1>
+    <p class="col-md-8 fs-4">
+      Track what you're learning by creating topics and adding entries over time.
+    </p>
+    <a class="btn btn-primary btn-lg" href="{% url 'logs:topics' %}">
+      View your topics
+    </a>
+  </div>
+</div>
+{% endblock content %}
